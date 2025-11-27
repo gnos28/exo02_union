@@ -3,8 +3,6 @@
 ## Contexte
 Vous avez reçu un fichier `main.ts` contenant du code JavaScript valide, mais non typé. Votre objectif est d'ajouter les annotations de types nécessaires pour rendre le code robuste et conforme aux spécifications ci-dessous.
 
-**Important :** Vous ne devez pas créer de fonctions. L'exercice se concentre uniquement sur la modélisation des données.
-
 ## Pré-requis
 - Vous pouvez exécuter le code avec `ts-node-dev main.ts` (ou simplement le vérifier via votre IDE).
 - Utilisez les concepts suivants :
